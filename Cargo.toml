@@ -23,7 +23,7 @@ anyhow = "1.0.104"
 # ssl: tcp:// contexts with stored certificates. ssh: ssh:// contexts, through
 # the system ssh binary, so ~/.ssh/config and the agent apply; the openssh crate
 # behind it is unix-only, hence the target table below.
-bollard = { version = "0.21.1", features = ["ssl"] }
+bollard = { version = "0.22.0", features = ["ssl"] }
 chrono = "0.4.45"
 clap = { version = "4.6.6", features = ["derive"] }
 clap_complete = "4.6.9"
